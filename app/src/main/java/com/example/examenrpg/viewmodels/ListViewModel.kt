@@ -34,9 +34,9 @@ class ListViewModel : ViewModel() {
             result = result.filter { it.nombre.contains(searchText, ignoreCase = true) }
         }
         result = if (ascending) {
-            result.sortedBy { it.nombre }
+            result.sortedBy { it.nivel }
         } else {
-            result.sortedByDescending { it.nombre }
+            result.sortedByDescending { it.nivel }
         }
         _uiState.value = result
     }

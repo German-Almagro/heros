@@ -12,7 +12,7 @@ class HeroeAdapter(
         RecyclerView.ViewHolder(binding.root) {
         fun bind(item: Heroe) {
             binding.tvClase.text = item.clase
-            binding.tvNivel.inputType = item.nivel
+            binding.tvNivel.text = "Nivel ${item.nivel}"
             binding.tvNombre.text = item.nombre
         }
     }
